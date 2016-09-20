@@ -1,4 +1,4 @@
-*3.8.0.0
+* 3.8.0.0
 ** REMOVING AZURE SUPPORT, as the Service Manager model is outdated. Azure will be supported again in the next release
 ** Offline patching of ISO files is no available: Update-LabIsoImage
 ** Added new role: DSCPullServer
