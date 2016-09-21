@@ -3,13 +3,13 @@
 ** Offline patching of ISO files is no available: Update-LabIsoImage
 ** Added new role: DSCPullServer
 ** Added new roles: ADFS, ADFSProxy, ADFSWAP
-** Rewritten the way how to auto-assign IP subnets and addresses
+** Rewritten the way how to auto-assign IP subnets and addresses. AL now also sets the IPV4 gateway if a routing machine is part of the lab
 ** New functions to manage certificate templates: New-LabCATemplate, Publish-LabCATemplate
 ** New functions to request certificates: Request-LabCertificate, Get-LabIssuingCA and internal function Find-CertificateAuthority
 ** New functions to export / import certificates: Get-LabCertificatePfx and Add-LabCertificatePfx
 ** Improved remoting. Variables and function can now be added to sessions using Add-VariableToPSSession and Add-FunctionToPSSession
 ** Writing helper functions that make is easier to write code that addresses lab machines: Sync-Parameter, Get-LabPSSession
-** The VM's notes field is not used more structured and flexible way (XML)
+** The VM's notes field is now used more structured and flexible way (XML)
 ** Get-Lab can now list existing labs using the List switch
 ** Fixed issues with net adapter ordering in Repair-LWHypervNetworkConfig
 ** Added new functions: Get / Set-LabMachineUacStatus 
