@@ -13,7 +13,7 @@ This solution supports setting up virtual machines with the following products
 * Office 2013, 2016
 
 ###Feature List
-* AutomatedLab (AL) makes the setup of labs extremely easy. Setting up a lab with just a single machine is only 3 lines (see the Introduction). And even complex labs can be defined with about 100 lines (see [sample scripts](https://github.com/AutomatedLab/AutomatedLab/tree/master/SampleScripts)).
+* AutomatedLab (AL) makes the setup of labs extremely easy. Setting up a lab with just a single machine is [only 3 lines](https://github.com/AutomatedLab/AutomatedLab/blob/master/SampleScripts/Introduction/01%20Single%20Win10%20Client.ps1). And even [complex labs](https://github.com/AutomatedLab/AutomatedLab/blob/master/SampleScripts/HyperV/BigLab%202012R2%20EX%20SQL%20ORCH%20VS%20OFF.ps1) can be defined with about 100 lines (see [sample scripts](https://github.com/AutomatedLab/AutomatedLab/tree/master/SampleScripts)).
 * AL can be used to setup scenarios to demo a PowerShell Gallery, PowerShell DSC Pull Server configurations, ADFS or just a 2 Active Directory forests trusting each other.
 * Create, restore and remove snapshots of some or all lab machines with one cmdlet (Checkpoint-LabVM, Restore-LabVMSnapshot, Remove-LabVMSnapshot).
 * Install Windows Features on one, some or all lab machines with one line of code (Install-LabWindowsFeature).
