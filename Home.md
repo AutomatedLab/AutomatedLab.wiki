@@ -5,7 +5,7 @@ AutomatedLab (AL) enables you to setup test and lab environments with multiple p
 
 ### Supported products
 This solution supports setting up virtual machines with the following products
-* Windows 7, 2008 R2, 8 / 8.1 and 2012 / 2012 R2, 10 / 2016 TP4
+* Windows 7, 2008 R2, 8 / 8.1 and 2012 / 2012 R2, 10 / 2016 TP5
 * SQL Server 2008, 2008R2, 2012, 2014
 * Visual Studio 2012, 2013, 2015
 * Exchange 2013
