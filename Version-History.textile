@@ -1,3 +1,8 @@
+* 3.8.0.1
+** Install-LabSoftwarePackage supports installation files on the VM or an ISO mounted inside the VM
+** Fixed a critical issue in Repair-LWHypervNetworkConfig 
+** Added support for Windows Server 2016 RTM
+** Updated a lot of sample scripts
 * 3.8.0.0
 ** REMOVING AZURE SUPPORT, as the Service Manager model is outdated. Azure will be supported again in the next release
 ** Offline patching of ISO files is no available: Update-LabIsoImage
