@@ -1,3 +1,5 @@
+* 3.8.0.5
+** Added support for Nano Server
 * 3.8.0.1
 ** Install-LabSoftwarePackage supports installation files on the VM or an ISO mounted inside the VM
 ** Fixed a critical issue in Repair-LWHypervNetworkConfig 
