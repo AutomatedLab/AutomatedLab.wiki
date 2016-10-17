@@ -1,3 +1,5 @@
+* 3.8.0.7
+** Fixed a serious bug affecting the creation of reference disks
 * 3.8.0.6
 ** Fixes a SQL Server install issue
 ** Fixed a regression that again used parameters not available on 2012 / 8.1 hosts
