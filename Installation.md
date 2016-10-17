@@ -14,5 +14,5 @@ Very important to AL is the LabSources folder that should look like this:
 
 ![Install3](https://cloud.githubusercontent.com/assets/11280760/19438178/e2ef5646-9478-11e6-8e4f-2a1652f9987b.png)
 
-
+If all that worked you are ready to go for [Getting Started](https://github.com/AutomatedLab/AutomatedLab/wiki/Getting-Started).
 
