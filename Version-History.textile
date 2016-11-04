@@ -1,3 +1,9 @@
+* 3.8.0.8
+** New DSC sample scripts
+** Added ValidationSettings to AutomatedLabDefinitions.psd1 (internal stuff)
+** Extended ADFS installation code
+** Test-LabMachineInternetConnectivity more fault tolerant
+Some bug fixing
 * 3.8.0.7
 ** Fixed a serious bug affecting the creation of reference disks
 * 3.8.0.6
