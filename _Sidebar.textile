@@ -1,3 +1,9 @@
 * "1. Installation":https://github.com/AutomatedLab/AutomatedLab/wiki/1.-Installation
 * "2. Getting Started":https://github.com/AutomatedLab/AutomatedLab/wiki/2.-Getting-Started
+* 3. Defining your lab
+** "Creating a new lab":https://github.com/AutomatedLab/AutomatedLab/wiki/Creating-a-new-lab
+** "Adding networks":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-Networks
+** "Adding machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-Machines
+** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
+** "Running custom commands":https://github.com/AutomatedLab/AutomatedLab/wiki/Running-Custom-Commands
 * "Version History":https://github.com/AutomatedLab/AutomatedLab/wiki/Version-History
