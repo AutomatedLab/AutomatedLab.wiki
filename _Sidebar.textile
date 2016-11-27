@@ -2,7 +2,7 @@
 * "2. Getting Started":https://github.com/AutomatedLab/AutomatedLab/wiki/2.-Getting-Started
 * 3. Defining your lab
 ** "Creating a new lab":https://github.com/AutomatedLab/AutomatedLab/wiki/Creating-a-new-lab
-** "Networks and IP Addresses"
+** "Networks and IP Addresses":https://github.com/AutomatedLab/AutomatedLab/wiki/Networks-and-IP-Addresses
 *** "Fully automated"
 *** "Simple definition"
 *** "Simple Internet Connected"
