@@ -3,7 +3,7 @@
 * 3. Defining your lab
 ** "Creating a new lab":https://github.com/AutomatedLab/AutomatedLab/wiki/Creating-a-new-lab
 ** "Networks and IP Addresses":https://github.com/AutomatedLab/AutomatedLab/wiki/Networks-and-IP-Addresses
-*** "Fully automated"
+*** "Fully automated":https://github.com/AutomatedLab/AutomatedLab/wiki/Fully-Automated-Networking
 *** "Simple definition"
 *** "Simple Internet Connected"
 *** "Complex Internet Connected"
