@@ -1,0 +1,3 @@
+AutomatedLab tries to make defining and deploying labs as easy as possible. Quite often you need some machines that can talk to each other but you are not interested in the IP configuration. In this case you do not have to care about networking and IP addresses at all. AL defines the virtual switch for you and also finds a free subnet for you.
+
+If you take a look at the introduction script [03 Single domain-joined server.ps1](https://github.com/AutomatedLab/AutomatedLab/blob/master/SampleScripts/Introduction/03%20Single%20domain-joined%20server.ps1) you will not find anything that defines a network. 
