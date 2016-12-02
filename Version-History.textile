@@ -1,3 +1,6 @@
+* 3.8.0.10
+** Important bug fixes when having machines with multiple network adapters
+** Some smaller bug fixes
 * 3.8.0.9
 ** Added control of disabling / enabling Windows Defender on VMs using the setting 'DisableWindowsDefender' in the AutomatedLab.psd1
 * 3.8.0.8
