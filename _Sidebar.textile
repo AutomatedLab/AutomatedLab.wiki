@@ -4,7 +4,7 @@
 ** "Creating a new lab":https://github.com/AutomatedLab/AutomatedLab/wiki/Creating-a-new-lab
 ** "Networks and IP Addresses":https://github.com/AutomatedLab/AutomatedLab/wiki/Networks-and-IP-Addresses
 *** "Fully automated":https://github.com/AutomatedLab/AutomatedLab/wiki/Fully-Automated-Networking
-*** "Simple netwok definitions": https://github.com/AutomatedLab/AutomatedLab/wiki/Simple-Netwok-Nefinitions
+*** "Simple netwok definitions":https://github.com/AutomatedLab/AutomatedLab/wiki/Simple-Netwok-Nefinitions
 *** "Simple Internet Connected"
 *** "Complex Internet Connected"
 ** "Adding machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-Machines
