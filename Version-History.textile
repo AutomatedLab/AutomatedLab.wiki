@@ -1,3 +1,7 @@
+* 3.8.0.11
+** Labs and machines have notes fields for personal data to store within the lab
+** Finally Added Office 2016 support
+** Bug fixing
 * 3.8.0.10
 ** Important bug fixes when having machines with multiple network adapters
 ** Some smaller bug fixes
