@@ -1,3 +1,9 @@
+* 3.9
+** Azure support over Resource Manager cmdlets
+** LabSources folder on Azure with synchronization of local LabSources folder
+** Help provided for most cmdlets
+** Bug Fixing
+** Rewritten Install-LabSoftwarePackage
 * 3.8.0.11
 ** Labs and machines have notes fields for personal data to store within the lab
 ** Finally Added Office 2016 support
