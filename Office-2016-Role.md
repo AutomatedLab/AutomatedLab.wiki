@@ -1,14 +1,11 @@
 ## Summary
 
-The Office 2016 Role is installing Office 2013 in a predefined standard configuration. If not customized, Office 2016 is installed in the computer licensing mode. There is an option to switch to shared computer activation.
+The Office 2016 Role is installing Office 2016 in a predefined standard configuration. If not customized, Office 2016 is installed in the computer licensing mode. There is an option to switch to shared computer activation.
 
 ## Role Assignment
 The role can be assigned to a machine like this:
 ``` PowerShell
 Add-LabMachineDefinition -Name Client1 -OperatingSystem 'Windows 10 Enterprise' -Roles Office2016
-
-$role = Get-LabMachineRoleDefinition -Role Office2016 -Properties @{ SharedComputerLicensing = '1' }
-Add-LabMachineDefinition -Name Client2 -OperatingSystem 'Windows 10 Enterprise' -Roles $role
 ```
 
 ## Requirements
@@ -20,4 +17,3 @@ Add-LabIsoImageDefinition -Name Office2016 -Path E:\LabSources\ISOs\en_office_pr
 
 ## Installation Process
 The installation is covered when calling 'Install-Lab' without using additional parameters. To start only the Office 2016 installation, you can use 'Install-Lab -Office2016'.
-
