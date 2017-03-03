@@ -8,12 +8,12 @@ The role can be assigned to a machine like this:
 Add-LabMachineDefinition -Name Client1 -OperatingSystem 'Windows 10 Enterprise' -Roles Office2016
 ```
 
+## Installation Process
+The installation is covered when calling 'Install-Lab' without using additional parameters. To start only the Office 2016 installation, you can use 'Install-Lab -Office2016'.
+
 ## Requirements
 In order to install this role, the Office 2016 ISO image needs to be added to the lab. Adding the ISO works like this:
 
 ``` PowerShell
 Add-LabIsoImageDefinition -Name Office2016 -Path E:\LabSources\ISOs\en_office_professional_plus_2016_x86_x64_dvd_6962141.iso
 ```
-
-## Installation Process
-The installation is covered when calling 'Install-Lab' without using additional parameters. To start only the Office 2016 installation, you can use 'Install-Lab -Office2016'.
