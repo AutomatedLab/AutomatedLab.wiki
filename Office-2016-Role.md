@@ -3,9 +3,14 @@
 The Office 2016 Role is installing Office 2016 in a predefined standard configuration. If not customized, Office 2016 is installed in the computer licensing mode. There is an option to switch to shared computer activation.
 
 ## Role Assignment
-The role can be assigned to a machine like this:
+The role can be assigned directly to a machine like this:
 ``` PowerShell
 Add-LabMachineDefinition -Name Client1 -OperatingSystem 'Windows 10 Enterprise' -Roles Office2016
+```
+Or if you want to change the licensing option, the role needs to be created first by means of Get-LabMachineRoleDefinition:
+``` PowerShell
+$role = Get-LabMachineRoleDefinition -Role Office2016 -Properties @{ ShredLicense = $true }
+Add-LabMachineDefinition -Name Client1 -OperatingSystem 'Windows 10 Enterprise' -Roles $role
 ```
 
 ## Installation Process
