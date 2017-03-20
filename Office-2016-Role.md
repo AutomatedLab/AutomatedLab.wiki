@@ -9,7 +9,7 @@ Add-LabMachineDefinition -Name Client1 -OperatingSystem 'Windows 10 Enterprise' 
 ```
 Or if you want to change the licensing option, the role needs to be created first by means of Get-LabMachineRoleDefinition:
 ``` PowerShell
-$role = Get-LabMachineRoleDefinition -Role Office2016 -Properties @{ ShredLicense = $true }
+$role = Get-LabMachineRoleDefinition -Role Office2016 -Properties @{ SharedLicense = $true }
 Add-LabMachineDefinition -Name Client1 -OperatingSystem 'Windows 10 Enterprise' -Roles $role
 ```
 
