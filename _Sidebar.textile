@@ -5,14 +5,14 @@
 ** "Networks and IP Addresses":https://github.com/AutomatedLab/AutomatedLab/wiki/Networks-and-IP-Addresses
 *** "Fully automated":https://github.com/AutomatedLab/AutomatedLab/wiki/Fully-Automated-Networking
 *** "Simple netwok definitions":https://github.com/AutomatedLab/AutomatedLab/wiki/Simple-Netwok-Nefinitions
-*** "Simple Internet Connected"
-*** "Complex Internet Connected"
-** "Adding machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-Machines"
-** "Roles":https://github.com/AutomatedLab/AutomatedLab/wiki/Roles"
-*** "Active Dirctory":https://github.com/AutomatedLab/AutomatedLab/wiki/Active-Dirctory-Role"
-*** "Office 2013":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2013-Role"
-*** "Office 2016":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2016-Role"
-** "Installing Windows Features":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Windows-Features"
-** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software"
-** "Running custom commands using Invoke-LabCommand":https://github.com/AutomatedLab/AutomatedLab/wiki/Running-Custom-Commands-using-Invoke-LabCommand"
-* "Version History":https://github.com/AutomatedLab/AutomatedLab/wiki/Version-History"
+*** "Simple Internet Connected
+*** "Complex Internet Connected
+** "Adding machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-Machines
+** "Roles":https://github.com/AutomatedLab/AutomatedLab/wiki/Roles
+*** "Active Dirctory":https://github.com/AutomatedLab/AutomatedLab/wiki/Active-Dirctory-Role
+*** "Office 2013":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2013-Role
+*** "Office 2016":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2016-Role
+** "Installing Windows Features":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Windows-Features
+** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
+** "Running custom commands using Invoke-LabCommand":https://github.com/AutomatedLab/AutomatedLab/wiki/Running-Custom-Commands-using-Invoke-LabCommand
+* "Version History":https://github.com/AutomatedLab/AutomatedLab/wiki/Version-History
