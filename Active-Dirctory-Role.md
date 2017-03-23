@@ -1,9 +1,9 @@
 ## Summary
 For Active Directory AutomatedLab provides three roles: RootDC, FirstChildDC and DC. AL knows about standard parameters for all roles but allows a fair amount of customization.
-AL supports multi-forest and / or multi-domain environments in a single lab. AL will try to get the number of domains to add from the definition of domain controllers. AL auto-detects domains in simple environment. If your lab is more complex, it is recommended to define the domains manually using the cmdlet Add-LabDomainDefinition.
+AL supports multi-forest and / or multi-domain environments in a single lab. AL will try to get the number of domains to add from the definition of domain controllers. AL auto-detects domains in a simple environment. If your lab is more complex, it is recommended to define the domains manually using the cmdlet Add-LabDomainDefinition.
 Some more documentation on the parameters is down below.
 ### Root Domain Controllers (RootDC)
-Each forest starts with a Root Domain Controller. The number of frosts in your lab is defined by the number of machines with the role RootDC and by the domains you are assigning these machines to. Having two Root Domain Controllers in a domain results in an error.
+Each forest starts with a Root Domain Controller. The number of forests in your lab is defined by the number of machines with the role RootDC and by the domains you are assigning these machines to. Having two Root Domain Controllers in a domain results in an error.
 The role RootDC supports the following parameters for customizations: SiteName, SiteSubnet, DomainFunctionalLevel and ForestFunctionalLevel.
 
 #### Role Assignment
@@ -61,11 +61,11 @@ Add-LabMachineDefinition -Name PDC1 -IpAddress 192.168.60.10 -DomainName emea.co
 The installation is done when calling 'Install-Lab' without using additional parameters. To start only the Active Directory installation, you can use 'Install-Lab -Domains’.
 
 ## Requirements
-This role cannot be assigned to a client OS. The only additional requirement is to provide the correct data if AL cannot discover your indent automatically.
+This role cannot be assigned to a client OS. The only additional requirement is to provide the correct data if AL cannot discover your intended setup automatically.
 
 ## Parameters
 ### ForestFunctionalLevel (RootDC)
-This value is only available for the RootDC role and takes the Forest Functional Leve. Valid values are
+This value is only available for the RootDC role and takes the Forest Functional Level. Valid values are
 - Win2008R2
 - Win2012
 - Win2012R2
@@ -89,5 +89,6 @@ This Boolean parameter makes the domain controller a read-only domain controller
 
 ### NewDomain (FirstChildDC)
 Defines the new domain name for the FirstChildDC. If this value is a FQDN, AL creates a new domain tree, in case of a short name a child domain is created.
+
 ### ParentDomain (FirstChildDC)
-This specifies the root domain the new domain should be under. The parameter takes the full FQDN.
+This specifies the root domain the new domain should be located in. The parameter takes the full FQDN.
