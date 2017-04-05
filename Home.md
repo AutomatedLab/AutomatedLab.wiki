@@ -1,7 +1,7 @@
 ## Summary
 AutomatedLab (AL) enables you to setup test and lab environments with multiple products or just a single VM in a very short time. There are only two requirements you need to make sure: You need the DVD ISO images (with product keys) and a Hyper-V host machine.
 
-## Download AutomatedLab (lateset version 3.9.2 released on 02/06/2017)
+## Download AutomatedLab (lateset version 4.0.1.1 released on April 4 2017)
 You can find an MSI installer [right here](https://github.com/AutomatedLab/AutomatedLab/releases) in GitHub if you do not want to compile your own version of AutomatedLab.
 
 ### [1. Installation](https://github.com/AutomatedLab/AutomatedLab/wiki/1.-Installation)
@@ -13,7 +13,7 @@ This solution supports setting up virtual machines with the following products
 * Windows 7, 2008 R2, 8 / 8.1 and 2012 / 2012 R2, 10 / 2016
 * SQL Server 2008, 2008R2, 2012, 2014
 * Visual Studio 2012, 2013, 2015
-* Exchange 2013
+* Exchange 2013, 2016
 * System Center Orchestrator 2012
 * Office 2013, 2016
 
