@@ -1,3 +1,12 @@
+* 4.0
+** CredSsp is now used by default
+** Added help to many cmdlets
+** Azure Labs now use a load balancer
+** Install-LabSoftwarePackage now supports AsScheduledJob to support packages that use Windows Update
+** AL shows a deployment summary
+** Improved installer to handle upgrades
+** Improved Get-LabInternetFile
+** Sync-LabAzureLabsources is now decoupled from a lab
 * 3.9
 ** Azure support over Resource Manager cmdlets
 ** LabSources folder on Azure with synchronization of local LabSources folder
