@@ -1,4 +1,7 @@
-* 4.0
+* 4.0.2
+** Support for SQL Server 2016
+** DSC Pull Server can be configured for EDB or MDB usage (role property DatabaseEngine)
+* 4.0.1
 ** CredSsp is now used by default
 ** Added help to many cmdlets
 ** Azure Labs now use a load balancer
