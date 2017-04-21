@@ -18,4 +18,5 @@
 ** Azure-based labs
 *** "Adding a subscription":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-your-Azure-subscription
 *** "Synchronising lab sources":https://github.com/AutomatedLab/AutomatedLab/wiki/Synchronising-lab-sources-with-Azure
+*** "Mounting ISOs":https://github.com/AutomatedLab/AutomatedLab/wiki/Mounting-Isos-On-Azure
 * "Version History":https://github.com/AutomatedLab/AutomatedLab/wiki/Version-History
