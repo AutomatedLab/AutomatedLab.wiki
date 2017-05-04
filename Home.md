@@ -1,7 +1,7 @@
 ## Summary
 AutomatedLab (AL) enables you to setup test and lab environments with multiple products or just a single VM in a very short time. There are only two requirements you need to make sure: You need the DVD ISO images (with product keys) and a Hyper-V host machine.
 
-## Download AutomatedLab (lateset version 4.0.1.1 released on April 4 2017)
+## Download AutomatedLab (lateset version 4.1.0 released on May 4 2017)
 You can find an MSI installer [right here](https://github.com/AutomatedLab/AutomatedLab/releases) in GitHub if you do not want to compile your own version of AutomatedLab.
 
 ### [1. Installation](https://github.com/AutomatedLab/AutomatedLab/wiki/1.-Installation)
