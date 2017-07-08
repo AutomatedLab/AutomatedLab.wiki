@@ -36,7 +36,13 @@ correct and try again.
 ```
 
 ## Demo (Solution)
-It requires just one additional line and you can use your local module on the remote machines:
+It requires just one additional line and you can use your local module on the remote machines and this is, how it works:
+1. You deploy your lab or import an import an existing one
+2. You create a new PSSession to one or more machines
+3. You send the module to these sessions
+4. Then you can use the module on the lab VM
+
+After using Send-ModuleToPSSession, everything works as desired.
 
 ``` PowerShell
 Import-Lab -Name POSH -NoValidation
