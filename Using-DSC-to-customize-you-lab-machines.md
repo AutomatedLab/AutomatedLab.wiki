@@ -4,7 +4,14 @@ Invoke-LabDSCConfiguration offers the same level of comfort as Invoke-LabCommand
 
 > Note: If you are not familiar with DSC, please consult the documentation published on MSDN [Windows PowerShell Desired State Configuration Overview](https://msdn.microsoft.com/en-us/powershell/dsc/overview).
 
-In order to use Invoke-LabDSCConfiguration, you have to define a local configuration on your host machine and you must have the required DSC resources available on your host machine as well. In following example, xWebAdministration is configured on some lab machines using the DSC resource xComputerManagement. Invoke-LabDSCConfiguration pushes the configuration including the DSC resource to all machines specified and configures the Local Configuration Manager (LCM) accordingly with default values. The configuration will be applied each 15 minutes on the lab VMs unless you re-configure the LCM or overwrite the configuration.
+In order to use Invoke-LabDSCConfiguration, you have to define a local configuration on your host machine and you must have the required DSC resources available on your host machine as well. To demonstrate how Invoke-LabDSCConfiguration works, this article features two demos. The first is extremely simple and does not use any non-standard DSC resourfes. The second is much more complex, uses the [xWebAdministration](https://github.com/PowerShell/xWebAdministration) DSC Resource and configuration data.
+
+## Demo 1:
+This configuration is just creating a single file with whatever content you define in the configuration data. The MOF file is created locally on the host and will be in \LabSources\DscConfigurations. The MOF file is then pushed to the lab machines specified with the ComputerName parameter.
+
+
+
+In following example, the File is configured on some lab machines using the DSC resource xComputerManagement. Invoke-LabDSCConfiguration pushes the configuration including the DSC resource to all machines specified and configures the Local Configuration Manager (LCM) accordingly with default values. The configuration will be applied each 15 minutes on the lab VMs unless you re-configure the LCM or overwrite the configuration.
 
 
 
