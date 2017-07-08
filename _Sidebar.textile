@@ -17,7 +17,7 @@
 ** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
 ** "Running custom commands using Invoke-LabCommand":https://github.com/AutomatedLab/AutomatedLab/wiki/Running-Custom-Commands-using-Invoke-LabCommand
 ** "Using DSC to customize you lab machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Using-DSC-to-customize-you-lab-machines
-5. Azure-based labs
+* 5. Azure-based labs
 ** "Adding a subscription":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-your-Azure-subscription
 ** "Synchronising lab sources":https://github.com/AutomatedLab/AutomatedLab/wiki/Synchronising-lab-sources-with-Azure
 ** "Mounting ISOs":https://github.com/AutomatedLab/AutomatedLab/wiki/Mounting-Isos-On-Azure
