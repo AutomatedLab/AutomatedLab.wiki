@@ -1,5 +1,5 @@
 * 4.2.0
-** Support for DSC (Invoke-LabDscConfiguration, Remove-LabDscLocalConfigurationManagerConfiguration)
+** Support for DSC (Invoke-LabDscConfiguration, Remove-LabDscLocalConfigurationManagerConfiguration, Set-LabDscLocalConfigurationManagerConfiguration)
 ** Modules can be send and stored to lab machine via a PSSession (Send-ModuleToPSSession)
 ** Compatible with the AzureRM 4.0.0 cmdlets
 ** DSC Pull Server can be installed in EDB or MDB database mode (DSC Pull Scenario 1 (Pull Configuration).ps1)
