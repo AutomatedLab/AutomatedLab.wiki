@@ -12,11 +12,13 @@
 *** "Active Directory":https://github.com/AutomatedLab/AutomatedLab/wiki/Active-Directory-Role
 *** "Office 2013":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2013-Role
 *** "Office 2016":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2016-Role
+* 4. Customizing your lab
 ** "Installing Windows Features":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Windows-Features
 ** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
 ** "Running custom commands using Invoke-LabCommand":https://github.com/AutomatedLab/AutomatedLab/wiki/Running-Custom-Commands-using-Invoke-LabCommand
-** Azure-based labs
-*** "Adding a subscription":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-your-Azure-subscription
-*** "Synchronising lab sources":https://github.com/AutomatedLab/AutomatedLab/wiki/Synchronising-lab-sources-with-Azure
-*** "Mounting ISOs":https://github.com/AutomatedLab/AutomatedLab/wiki/Mounting-Isos-On-Azure
+** "Using DSC to customize you lab machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Using-DSC-to-customize-you-lab-machines
+5. Azure-based labs
+** "Adding a subscription":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-your-Azure-subscription
+** "Synchronising lab sources":https://github.com/AutomatedLab/AutomatedLab/wiki/Synchronising-lab-sources-with-Azure
+** "Mounting ISOs":https://github.com/AutomatedLab/AutomatedLab/wiki/Mounting-Isos-On-Azure
 * "Version History":https://github.com/AutomatedLab/AutomatedLab/wiki/Version-History
