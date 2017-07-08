@@ -6,7 +6,7 @@ Send-ModuleToPSSession will try to send the module using SMB first and if this d
 The module will be copied either to the Program Files\WindowsPowerShell\Modules or to the module path of the user used for opening the PSSession, depending of the scope you set: AllUsers, CurrentUser.
 There is also a switch to look for all module dependencies and copy them as well.
 
-** Demo (Problem)
+## Demo (Problem)
 The following code block demos the problem. You have a module locally on your machine and have successfully tested some code. Now you want to invoke that code on all lab machines (Azure or Hyper-V) but the module is not there yet.
 
 ``` PowerShell
@@ -35,7 +35,7 @@ correct and try again.
     + FullyQualifiedErrorId : CommandNotFoundException
 ```
 
-** Demo (Solution)
+## Demo (Solution)
 It requires just one additional line and you can use your local module on the remote machines:
 
 ``` PowerShell
