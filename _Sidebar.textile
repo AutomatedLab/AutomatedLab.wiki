@@ -16,6 +16,7 @@
 ** "Installing Windows Features":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Windows-Features
 ** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
 ** "Running custom commands using Invoke-LabCommand":https://github.com/AutomatedLab/AutomatedLab/wiki/Running-Custom-Commands-using-Invoke-LabCommand
+*** Send-ModuleToPSSession to use local modules on a remote machine
 ** "Using DSC to customize you lab machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Using-DSC-to-customize-you-lab-machines
 * 5. Azure-based labs
 ** "Adding a subscription":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-your-Azure-subscription
