@@ -31,21 +31,21 @@ On Azure, this is not required. AL select an image with SQL Server already insta
 Parameters and Default Values
 The following table contains all the parameters the SQL role offers including the default values. All these parameters are actually provided by the SQL Server installation routine. For further documentation please refer to [Install SQL Server from the Command Prompt](https://docs.microsoft.com/en-us/sql/database-engine/install-windows/install-sql-server-2016-from-the-command-prompt#Install). SQL Server supports way more parameters as defines in the table below, however AL can only handle these ones yet.
 
-Features                        SQL,AS,RS,IS,Tools
-InstanceName                    MSSQLServer
-Collation                       Latin1_General_CI_AS
-SQLSvcAccount                   NT Authority\Network Service
-SQLSvcPassword
-AgtSvcAccount                   NT Authority\System
-AgtSvcPassword
-RsSvcAccount                    NT Authority\Network Service
-AgtSvcStartupType               Disabled
-BrowserSvcStartupType           Disabled
-RsSvcStartupType                Automatic
-AsSysAdminAccounts              BUILTIN\Administrators
-AsSvcAccount                    NT Authority\System
-IsSvcAccount                    NT Authority\System
-SQLSysAdminAccounts             BUILTIN\Administrators
+* Features:                        SQL,AS,RS,IS,Tools
+* InstanceName:                    MSSQLServer
+* Collation:                       Latin1_General_CI_AS
+* SQLSvcAccount:                   NT Authority\Network Service
+* SQLSvcPassword:
+* AgtSvcAccount:                   NT Authority\System
+* AgtSvcPassword:
+* RsSvcAccount:                    NT Authority\Network Service
+* AgtSvcStartupType:               Disabled
+* BrowserSvcStartupType:           Disabled
+* RsSvcStartupType:                Automatic
+* AsSysAdminAccounts:              BUILTIN\Administrators
+* AsSvcAccount:                    NT Authority\System
+* IsSvcAccount:                    NT Authority\System
+* SQLSysAdminAccounts:             BUILTIN\Administrators
 
 ## Internals
 The SQL Server installation is running in a scheduled job. For troubleshooting logs and the command that is actually used to trigger the installation can be found in the directory C:\DeployDebug.
