@@ -18,7 +18,9 @@
 ** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
 ** "Running custom commands using Invoke-LabCommand":https://github.com/AutomatedLab/AutomatedLab/wiki/Running-Custom-Commands-using-Invoke-LabCommand
 *** "Send local module to remote machine":https://github.com/AutomatedLab/AutomatedLab/wiki/Send-local-module-to-remote-machine
-** "Using DSC to customize you lab machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Using-DSC-to-customize-you-lab-machines
+** "Using DSC to customize you lab machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Using-DSC-to-customize-you-
+lab-machines
+** "Exchanging Files with lab VMs":https://github.com/AutomatedLab/AutomatedLab/wiki/Exchanging-Files-with-Lab-VMs
 * 5. Azure-based labs
 ** "Adding a subscription":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-your-Azure-subscription
 ** "Synchronising lab sources":https://github.com/AutomatedLab/AutomatedLab/wiki/Synchronising-lab-sources-with-Azure
