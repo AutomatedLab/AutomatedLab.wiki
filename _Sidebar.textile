@@ -20,6 +20,7 @@
 *** "Send local module to remote machine":https://github.com/AutomatedLab/AutomatedLab/wiki/Send-local-module-to-remote-machine
 ** "Using DSC to customize your lab machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Using-DSC-to-customize-your-lab-machines
 ** "Exchanging Files with lab VMs":https://github.com/AutomatedLab/AutomatedLab/wiki/Exchanging-Files-with-Lab-VMs
+** "Getting lab notifications":https://github.com/AutomatedLab/AutomatedLab/wiki/Getting-lab-notifications
 * 5. Azure-based labs
 ** "Adding a subscription":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-your-Azure-subscription
 ** "Synchronising lab sources":https://github.com/AutomatedLab/AutomatedLab/wiki/Synchronising-lab-sources-with-Azure
