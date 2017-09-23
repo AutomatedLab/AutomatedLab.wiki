@@ -54,7 +54,7 @@ $role = Get-LabMachineRoleDefinition -Role DC @{
     SiteSubnet = '192.168.60.0/24'
     ReadOnly = 'true'
 }
-Add-LabMachineDefinition -Name PDC1 -IpAddress 192.168.60.10 -DomainName emea.contoso.com -Roles $role
+Add-LabMachineDefinition -Name RODC1 -IpAddress 192.168.60.10 -DomainName emea.contoso.com -Roles $role
 ```
 
 ## Installation Process
