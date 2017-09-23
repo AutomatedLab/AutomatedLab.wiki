@@ -52,7 +52,7 @@ Using all these parameters looks like this:
 $role = Get-LabMachineRoleDefinition -Role DC @{
     SiteName = 'Milano'
     SiteSubnet = '192.168.60.0/24'
-    ReadOnly = 'true'
+    IsReadOnly = 'true'
 }
 Add-LabMachineDefinition -Name RODC1 -IpAddress 192.168.60.10 -DomainName emea.contoso.com -Roles $role
 ```
@@ -84,8 +84,8 @@ When defined, AL creates the given site after promoting the domain controller an
 ### SiteSubnet
 When defined, AL creates a new Active Directory Replication subnet and assigns it to the site creates previously. The parameter SiteSubnet requires SiteName to be defined.
 
-### ReadOnly (DC)
-This string parameter makes the domain controller a read-only domain controller. Use 'true' to enable the ReadOnly role.
+### IsReadOnly (DC)
+This string parameter makes the domain controller a read-only domain controller. Use 'true' to enable the ReadOnly DC role.
 
 ### NewDomain (FirstChildDC)
 Defines the new domain name for the FirstChildDC. If this value is a FQDN, AL creates a new domain tree, in case of a short name a child domain is created.
