@@ -1,3 +1,8 @@
+* 4.4.0
+** Support for Hybrid Labs. You can connect labs running on Azure and / or Hyper-V using a VPN (Connect-Lab)
+** Support for the latest AzureRm Cmdlets (4.4.1)
+** AL shows toast notifications now when starting deploying a lab and when the deployment is finished
+** Bug fixing especially for Azure
 * 4.2.0
 ** Support for DSC (Invoke-LabDscConfiguration, Remove-LabDscLocalConfigurationManagerConfiguration, Set-LabDscLocalConfigurationManagerConfiguration)
 ** Modules can be send and stored to lab machine via a PSSession (Send-ModuleToPSSession)
