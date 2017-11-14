@@ -28,7 +28,19 @@ When working on Hyper-V you must add the SQL Server ISO file to the lab. The nam
 Add-LabIsoImageDefinition -Name SQLServer2014 -Path $labSources\ISOs\en_sql_server_2014_standard_edition_with_service_pack_2_x64_dvd_8961564.iso
 On Azure, this is not required. AL select an image with SQL Server already installed.
 
-Parameters and Default Values
+## Install sample databases  
+To install the official sample databases, you can simply say so in your role definition.  
+```powershell
+$role = Get-LabMachineRoleDefinition -Role SQLServer2014 -Properties @{InstallSampleDatabase = 'true' }
+Add-LabMachineDefinition -Name POSHDB1 -Memory 2GB -Roles $role
+```  
+This will automatically pull the current version of the database fitting your SQL edition from the download links specified in the module manifest, AutomatedLab.psd1.  
+Additionally, you can use the following cmdlet after your lab has been installed:  
+```powershell
+Install-LabSqlSampleDatabases -Machine (Get-LabVm -Role SQLServer2014 | Select-Object -First 1)
+```
+
+## Parameters and Default Values
 The following table contains all the parameters the SQL role offers including the default values. All these parameters are actually provided by the SQL Server installation routine. For further documentation please refer to [Install SQL Server from the Command Prompt](https://docs.microsoft.com/en-us/sql/database-engine/install-windows/install-sql-server-2016-from-the-command-prompt#Install). SQL Server supports way more parameters as defines in the table below, however AL can only handle these ones yet.
 
 * Features:                        SQL,AS,RS,IS,Tools
