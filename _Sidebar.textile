@@ -13,6 +13,7 @@
 *** "Office 2013":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2013-Role
 *** "Office 2016":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2016-Role
 *** "SQL Server (all versions)":https://github.com/AutomatedLab/AutomatedLab/wiki/SQL-Server-Role
+*** "Failover clustering":https://github.com/AutomatedLab/AutomatedLab/wiki/Failover-clustering
 * 4. Customizing your lab
 ** "Installing Windows Features":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Windows-Features
 ** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
