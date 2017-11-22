@@ -5,7 +5,7 @@ This feature works with Hyper-V VMs as well as Azure VMs.
 ## How to use it – send
 To send a file or directory to a lab machine, only the local source path and the machine name is required. There is no difference whether the machine is on Hyper-V or Azure.
 ```
-Note: Copy-LabFileItem wraps the cmelets Send-File and Send-Directory,
+Note: Copy-LabFileItem wraps the cmdlets Send-File and Send-Directory,
 both define in the PSFileTransfer module.
 ```
 
