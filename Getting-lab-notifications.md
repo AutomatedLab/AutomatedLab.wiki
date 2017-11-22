@@ -21,5 +21,31 @@ param
     )
 }
 ```
-To store user-specific settings like keys, ports, ... make use of the PrivateData hashtable inside the module manifest of AutomatedLabNotification.
+To store user-specific settings like keys, ports, ... make use of the PrivateData hashtable inside the module manifest of AutomatedLabNotification:  
+```powershell
+PrivateData            = @{
+
+        Ifttt = @{
+            
+            Key       = "Your IFTTT key here"
+            EventName = "The name of your IFTTT event"
+        }
+
+        Mail  = @{
+            To         = "Your recipient array here"
+            CC         = "Your CC array here"
+            SmtpServer = "Your SMTP server here"
+            From       = "Your sender here"
+            Priority   = "Normal"
+            Port       = 25
+        }
+
+        Toast = @{
+            Provider = 'AutomatedLab'
+        }
+
+    }
+```  
+To work with IFTTT, simply create a Webhook applet (https://ifttt.com/maker_webhooks). You can find your key here: https://ifttt.com/services/maker_webhooks/settings. You also need the event name of your applet.  
+
 Last but not least: If you think of a cool provider, just develop it and send us your pull request!
