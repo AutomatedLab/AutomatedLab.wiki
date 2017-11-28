@@ -6,13 +6,13 @@ Install-LabWindowsFeature uses Invoke-LabCommand that is discussed in <TODO>. As
 The following command installs the Remote Sever Administration tools (RSAT) on the machines Server1 and Server2:
 
 ``` PowerShell
-Install-LabWindowsFeature -Name RSAT -ComputerName 'server1', 'server2' -IncludeAllSubFeature 
+Install-LabWindowsFeature -FeatureName RSAT -ComputerName 'server1', 'server2' -IncludeAllSubFeature 
 ```
 It is also possible to push the activity into the background using the AsJob switch. You can start the installation on multiple machines and then wait for the jobs to complete. 
 
 If AsJob is used along with PassThru, Install-LabWindowsFeature returns the job objects. If just PassThru is used, the cmdlet return the result of the feature installation.
 
 ``` PowerShell
-$jobs = Install-LabWindowsFeature -Name RSAT -ComputerName 'server1', 'server2' -IncludeAllSubFeature -AsJob -PassThru
+$jobs = Install-LabWindowsFeature -FeatureName RSAT -ComputerName 'server1', 'server2' -IncludeAllSubFeature -AsJob -PassThru
 $result = Wait-LWLabJob -Job $jobs -ProgressIndicator 10 -NoDisplay -PassThru
 ```
