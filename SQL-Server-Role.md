@@ -1,8 +1,8 @@
 ## Summary
-All version of SQL Server from 2008 to 2016 are covered by AutomatedLab. AL knows about standard parameters for all roles but allows a fair amount of customization. For standard scenarios it is totally sufficient to assign the desired SQL Server role to a machine. This leaves everything on default which should be fine if you just need a database in your lab.
+All version of SQL Server from 2008 to 2017 are covered by AutomatedLab. AL knows about standard parameters for all roles but allows a fair amount of customization. For standard scenarios it is totally sufficient to assign the desired SQL Server role to a machine. This leaves everything on default which should be fine if you just need a database in your lab.
 
 ## Role Assignment
-The simple assignment that takes the default settings is only on line of code. It works the same for SQL 2008 to 2016. The role names are: SQLServer2008, SQLServer2008R2, SQLServer2012, SQLServer2014, SQLServer2016.
+The simple assignment that takes the default settings is only on line of code. It works the same for SQL 2008 to 2017. The role names are: SQLServer2008, SQLServer2008R2, SQLServer2012, SQLServer2014, SQLServer2016 and SQLServer2017.
 
 ``` PowerShell
 Add-LabMachineDefinition -Name SQL1 -OperatingSystem 'Windows 2012 R2 SERVERDATACENTER' -Roles SQLServer2012
@@ -51,6 +51,7 @@ The following table contains all the parameters the SQL role offers including th
 * AgtSvcAccount:                   NT Authority\System
 * AgtSvcPassword:
 * RsSvcAccount:                    NT Authority\Network Service
+* RsSvcPassword:
 * AgtSvcStartupType:               Disabled
 * BrowserSvcStartupType:           Disabled
 * RsSvcStartupType:                Automatic
@@ -58,7 +59,9 @@ The following table contains all the parameters the SQL role offers including th
 * AsSvcAccount:                    NT Authority\System
 * IsSvcAccount:                    NT Authority\System
 * SQLSysAdminAccounts:             BUILTIN\Administrators
+* ConfigurationFile:
 
 ## Internals
 The SQL Server installation is running in a scheduled job. For troubleshooting logs and the command that is actually used to trigger the installation can be found in the directory C:\DeployDebug.
-If more than one SQL Server is defined in the lab, up to four are installed in parallel.
+If more than one SQL Server is defined in the lab, up to four are installed in parallel. If a configuration file is specified alongside parameters the configuration file will be copied to all necessary machines and used automatically.  
+In case accounts are used that are neither BUILTIN or NT Authority accounts, they will be created either locally (if no domain is specified) or domain-wide (if the username is domain\user or user@domain).
