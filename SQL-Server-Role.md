@@ -59,6 +59,7 @@ The following table contains all the parameters the SQL role offers including th
 * AsSvcAccount:                    NT Authority\System
 * IsSvcAccount:                    NT Authority\System
 * SQLSysAdminAccounts:             BUILTIN\Administrators
+* InstallSampleDatabase:           true, false
 * ConfigurationFile:
 
 ## Internals
