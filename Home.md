@@ -1,6 +1,17 @@
 ## Summary
 AutomatedLab (AL) enables you to setup test and lab environments with multiple products or just a single VM in a very short time. There are only two requirements you need to make sure: You need the DVD ISO images (with product keys) and a Hyper-V host machine.
 
+### Requirements
+Apart from the module itself your system needs to meet the following requirements:
+- Windows Management Framework 5+
+- Windows Server 2012 R2+ / Windows 8.1+
+- Required OS language is en-us
+- Admin privileges are required
+- ISO files for all operating systems and roles to be deployed
+- Intel VT-x or AMD/V capable CPU
+- A decent amount of RAM
+- An SSD for your machines is highly recommended as many issues arise from slow HDDs
+
 ## Download AutomatedLab (lateset version 4.4.0 released on Oktober 27 2017)
 You can find an MSI installer [right here](https://github.com/AutomatedLab/AutomatedLab/releases) in GitHub if you do not want to compile your own version of AutomatedLab.
 
