@@ -5,10 +5,48 @@ Adding roles to AutomatedLab was painful and complicated and almost only possibl
 Custom roles can be defined by just one file or can be quite complex. A very simple one that explains all the features of custom roles is the [DemoCustomRole](https://github.com/AutomatedLab/AutomatedLab/wiki/DemoCustomRole). When assigning a custom role to a machine you can specify parameters to make the use flexible.
 
 ## The concept in short
+### Simlpe Custom Role
 Defining a new custom role is as simple as that:
-- Create a new folder in LabSources\CustomRoles named after your role
-- Create a PS1 file in the newly created folder with the same name
+- Create a new folder in LabSources\CustomRoles named after your role, for example TestRole.
+- Create a PS1 file in the newly created folder with the same name (TestRole.ps1).
 
-You are done. Now the AutomatedLab cmdlet Get-LabPostInstallationActivity will pick up that new role when using the parameter CustomRole (if PowerShell auto-comlete is quick enough and does not time out).
+You are done. Now the AutomatedLab cmdlet Get-LabPostInstallationActivity will pick up that new role when using the parameter CustomRole (if PowerShell auto-comlete is quick enough and does not time out). That role can be passed to a machine then
+
+``` PowerShell
+$role = Get-LabPostInstallationActivity -CustomRole TestRole
+Add-LabMachineDefinition -Name TestServer -PostInstallationActivity $role
+```
+
+During the deployment, AutomatedLab sends the TestRole folder to the virtual machine and runs the script 'TestRole.ps1' there remotely. This is the most simple implementation. There are no parameters, just a single script and no local activities.
+
+### Running local activities on the host as part of a custom role
+Quite often in order to install a role you need some files from the internet but the VMs are not internet connected. For that the custom role feature looks for two scripts in the custom role folder:
+- HostInit.ps1 (invoked locally)
+- <CustomRoleName>.ps1 (invoked remotely on the VM)
+- HostCleanup.ps1 (invoked locally)
+
+The HostInit script is run before anything is triggered on the VM and the cleanup script after the custom role script has been invoked on the VM. It is not mandatory to have all three scripts. You can have a custom role with just a HostInit script running locally and no custom role script. A good example is the MDT custom role.
+
+### Custom Role Parameters
+Parameters can be defined as well like this:
+
+``` PowerShell
+$role = Get-LabPostInstallationActivity -CustomRole TestRole -Properties @{ param1 = 'Test'; param2 = 100}
+```
+
+AutomatedLab will throw an error if the custom role script's parameters do not match the hashtable defined. It also checks for mandatory parameters in the script and throws an error if these are not assigned in the properties hashtable.
+
+If you use HostInit and / or HostCleanup scripts, AutomatedLab verifies the properties hashtable against all these scripts. The hashtable will be filtered before invoking the scripts and splatting the parameters. The DemoCustomRole shows this.
+
+### More Complex Custom Role
+As AutomatedLab copies the whole folder to the machine the role is assigned to, you can also have a script that calls other scripts. For example TestRole.ps1 could look like this:
+
+``` PowerShell
+& $PSScriptRoor\Init.ps1
+& $PSScriptRoor\Install.ps1
+& $PSScriptRoor\Customizations.ps1
+```
+
+The same pattern can be used for HostInit and HostCleanp as well. You do not have to put all the logic in just one file.
 
 
