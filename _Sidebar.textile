@@ -14,6 +14,9 @@
 *** "Office 2016":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2016-Role
 *** "SQL Server (all versions)":https://github.com/AutomatedLab/AutomatedLab/wiki/SQL-Server-Role
 *** "Failover clustering":https://github.com/AutomatedLab/AutomatedLab/wiki/Failover-clustering
+** "Custom Roles":https://github.com/AutomatedLab/AutomatedLab/wiki/Custom-Roles
+*** "Custom Roles Concept":https://github.com/AutomatedLab/AutomatedLab/wiki/Custom-Roles-Concept
+*** "DemoCustomRole":https://github.com/AutomatedLab/AutomatedLab/wiki/DemoCustomRole
 * 4. Customizing your lab
 ** "Installing Windows Features":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Windows-Features
 ** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
