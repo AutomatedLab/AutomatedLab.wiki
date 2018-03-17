@@ -8,6 +8,7 @@
 *** "Simple Internet Connected":https://github.com/AutomatedLab/AutomatedLab/wiki/Simple-Connected-Network-Definitions
 *** "Complex Internet Connected":https://github.com/AutomatedLab/AutomatedLab/wiki/
 ** "Adding machines":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-Machines
+*** "Linux VMs":https://github.com/AutomatedLab/AutomatedLab/wiki/Deploying-a-lab-with-Linux-VMs
 ** "Roles":https://github.com/AutomatedLab/AutomatedLab/wiki/Roles
 *** "Active Directory":https://github.com/AutomatedLab/AutomatedLab/wiki/Active-Directory-Role
 *** "Office 2013":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2013-Role
