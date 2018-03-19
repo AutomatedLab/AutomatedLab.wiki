@@ -21,11 +21,11 @@ During the deployment, AutomatedLab sends the TestRole folder to the virtual mac
 
 ### Running local activities on the host as part of a custom role
 Quite often in order to install a role you need some files from the internet but the VMs are not internet connected. For that the custom role feature looks for two scripts in the custom role folder:
-- HostInit.ps1 (invoked locally)
+- HostStart.ps1 (invoked locally)
 - <CustomRoleName>.ps1 (invoked remotely on the VM)
-- HostCleanup.ps1 (invoked locally)
+- HostEnd.ps1 (invoked locally)
 
-The HostInit script is run before anything is triggered on the VM and the cleanup script after the custom role script has been invoked on the VM. It is not mandatory to have all three scripts. You can have a custom role with just a HostInit script running locally and no custom role script. A good example is the MDT custom role.
+The HostStart script is run before anything is triggered on the VM and the HostEnd script after the custom role script has been invoked on the VM. It is not mandatory to have all three scripts. You can have a custom role with just a HostStart script running locally and no custom role script or with just a custom role script and nothing that runs on the host. A good example is the MDT custom role.
 
 ### Custom Role Parameters
 Parameters can be defined as well like this:
@@ -36,7 +36,7 @@ $role = Get-LabPostInstallationActivity -CustomRole TestRole -Properties @{ para
 
 AutomatedLab will throw an error if the custom role script's parameters do not match the hashtable defined. It also checks for mandatory parameters in the script and throws an error if these are not assigned in the properties hashtable.
 
-If you use HostInit and / or HostCleanup scripts, AutomatedLab verifies the properties hashtable against all these scripts. The hashtable will be filtered before invoking the scripts and splatting the parameters. The DemoCustomRole shows this.
+If you use HostStart and / or HostEnd scripts, AutomatedLab verifies the properties hashtable against all these scripts. The hashtable will be filtered before invoking the scripts and splatting the parameters. The DemoCustomRole shows this.
 
 ### More Complex Custom Role
 As AutomatedLab copies the whole folder to the machine the role is assigned to, you can also have a script that calls other scripts. For example TestRole.ps1 could look like this:
@@ -47,6 +47,4 @@ As AutomatedLab copies the whole folder to the machine the role is assigned to, 
 & $PSScriptRoor\Customizations.ps1
 ```
 
-The same pattern can be used for HostInit and HostCleanp as well. You do not have to put all the logic in just one file.
-
-
+The same pattern can be used for HostStart and HostEnd as well. You do not have to put all the logic in just one file.
