@@ -17,7 +17,6 @@
 *** "Failover clustering":https://github.com/AutomatedLab/AutomatedLab/wiki/Failover-clustering
 *** "Release Pipeline with TFS":https://github.com/AutomatedLab/AutomatedLab/wiki/Tfs-Ci-Cd
 ** "Custom Roles":https://github.com/AutomatedLab/AutomatedLab/wiki/Custom-Roles
-*** "DemoCustomRole":https://github.com/AutomatedLab/AutomatedLab/wiki/DemoCustomRole
 * 4. Customizing your lab
 ** "Installing Windows Features":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Windows-Features
 ** "Installing software":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Software
