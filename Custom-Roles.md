@@ -48,3 +48,9 @@ As AutomatedLab copies the whole folder to the machine the role is assigned to, 
 ```
 
 The same pattern can be used for HostStart and HostEnd as well. You do not have to put all the logic in just one file.
+
+### Demo Roles
+AutomatedLab comes with some some roles.
+* [DemoCustomRole](https://github.com/AutomatedLab/AutomatedLab/tree/develop/LabSources/CustomRoles/DemoCustomRole): This is a easy sample that shows how the parameter handling works and how the files are related to each other.
+* [MDT](https://github.com/AutomatedLab/AutomatedLab/tree/develop/LabSources/CustomRoles/MDT): This role installs an MDT server. It only comes with a HostStart.ps1 script and does not have a custom role script (MDT.ps1) that is invoked on the lab VM.
+* [ProGet5](https://github.com/AutomatedLab/AutomatedLab/tree/develop/LabSources/CustomRoles/ProGet5): This role installs an Inedo ProGet server, also without a custom role script. All the orchestration is done locally on the host.
