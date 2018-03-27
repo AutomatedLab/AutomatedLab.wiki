@@ -21,5 +21,5 @@ We plan to release this info as a nice Power BI dashboard so that all of you can
 ## I want to opt out!
 Sure thing. Either of the following works:
 - Create an environmental variable called AUTOMATEDLAB_TELEMETRY_OPTOUT which contains 1, true, or yes
-- Use the cmdlet ```Disable-LabTelemetry```
+- Use the cmdlet ```Disable-LabTelemetry```  
 If at any time you want to re-enable telemetry, set the variable to 0, false or no or call ```Enable-LabTelemetry```
