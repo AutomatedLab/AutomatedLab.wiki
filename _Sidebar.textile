@@ -30,4 +30,5 @@
 ** "Adding a subscription":https://github.com/AutomatedLab/AutomatedLab/wiki/Adding-your-Azure-subscription
 ** "Synchronising lab sources":https://github.com/AutomatedLab/AutomatedLab/wiki/Synchronising-lab-sources-with-Azure
 ** "Mounting ISOs":https://github.com/AutomatedLab/AutomatedLab/wiki/Mounting-Isos-On-Azure
+* "6. Lab telemetry data":https://github.com/AutomatedLab/AutomatedLab/wiki/Lab-Telemetry
 * "Version History":https://github.com/AutomatedLab/AutomatedLab/wiki/Version-History
