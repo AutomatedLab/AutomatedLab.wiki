@@ -15,7 +15,7 @@
 *** "Office 2016":https://github.com/AutomatedLab/AutomatedLab/wiki/Office-2016-Role
 *** "SQL Server (all versions)":https://github.com/AutomatedLab/AutomatedLab/wiki/SQL-Server-Role
 *** "Failover clustering":https://github.com/AutomatedLab/AutomatedLab/wiki/Failover-clustering
-*** "Release Pipeline with TFS":https://github.com/AutomatedLab/AutomatedLab/wiki/Tfs-Ci-Cd
+*** "Release Pipeline with TFS":https://github.com/AutomatedLab/AutomatedLab/wiki/TFS-CI-CD-Pipeline
 ** "Custom Roles":https://github.com/AutomatedLab/AutomatedLab/wiki/Custom-Roles
 * 4. Customizing your lab
 ** "Installing Windows Features":https://github.com/AutomatedLab/AutomatedLab/wiki/Installing-Windows-Features
