@@ -2,6 +2,7 @@
 * "2. Getting Started":https://github.com/AutomatedLab/AutomatedLab/wiki/2.-Getting-Started
 * 3. Defining your lab
 ** "Creating a new lab":https://github.com/AutomatedLab/AutomatedLab/wiki/Creating-a-new-lab
+*** "Using the REST API":https://github.com/AutomatedLab/AutomatedLab/wiki/Lab-building-REST-API
 ** "Networks and IP Addresses":https://github.com/AutomatedLab/AutomatedLab/wiki/Networks-and-IP-Addresses
 *** "Fully automated":https://github.com/AutomatedLab/AutomatedLab/wiki/Fully-Automated-Networking
 *** "Simple network definitions":https://github.com/AutomatedLab/AutomatedLab/wiki/Simple-Network-Definitions
