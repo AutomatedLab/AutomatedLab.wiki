@@ -7,6 +7,17 @@ Invoke-LabDSCConfiguration offers the same level of comfort as Invoke-LabCommand
 
 In order to use Invoke-LabDSCConfiguration, you have to define a local configuration on your host machine and you must have the required DSC resources available on your host machine as well. To demonstrate how Invoke-LabDSCConfiguration works, this article features two demos. The first is extremely simple and does not use any non-standard DSC resources. The second is much more complex, uses the [xWebAdministration](https://github.com/PowerShell/xWebAdministration) DSC Resource and configuration data.
 
+> Note: The DSC configuration must be stored in a file. Just having it in memory is not enough. Also having the DSC configuration in an unsaved script does not work. If you do so, you the the following error:
+
+```
+Write-Error : The configuration 'Demo1' could not be found in a file. Please put the configuration into a file and try again.
+At C:\Program Files\WindowsPowerShell\Modules\AutomatedLab.Common\1.1.65\DscHelper\Public\Get-DscConfigurationImportedResource.ps1:19 char:13
++             Write-Error "The configuration '$Name' could not be found ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Write-Error
+```
+
 ## Demo 1
 This configuration is just creating a single file with whatever content you define in the configuration data. The MOF file is created locally on the host in \LabSources\DscConfigurations. The MOF file is then pushed to the lab machines specified by the ComputerName parameter and the Local Configuration Manager (LCM) is configured accordingly with default values. The configuration will be applied each 15 minutes on the lab VMs unless you re-configure the LCM or overwrite the configuration.
 
