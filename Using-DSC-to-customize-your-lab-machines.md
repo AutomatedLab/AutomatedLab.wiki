@@ -7,7 +7,7 @@ Invoke-LabDSCConfiguration offers the same level of comfort as Invoke-LabCommand
 
 In order to use Invoke-LabDSCConfiguration, you have to define a local configuration on your host machine and you must have the required DSC resources available on your host machine as well. To demonstrate how Invoke-LabDSCConfiguration works, this article features two demos. The first is extremely simple and does not use any non-standard DSC resources. The second is much more complex, uses the [xWebAdministration](https://github.com/PowerShell/xWebAdministration) DSC Resource and configuration data.
 
-> Note: The DSC configuration must be stored in a file. Just having it in memory is not enough. Also having the DSC configuration in an unsaved script does not work. If you do so, you the the following error:
+> ***Note: The DSC configuration must be stored in a file. Just having it in memory is not enough. Also having the DSC configuration in an unsaved script does not work. If you do so, you the the following error:***
 
 ```
 Write-Error : The configuration 'Demo1' could not be found in a file. Please put the configuration into a file and try again.
