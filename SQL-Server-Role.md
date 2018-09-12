@@ -20,6 +20,10 @@ $role = Get-LabMachineRoleDefinition -Role SQLServer2016 @{
 Add-LabMachineDefinition -Name SQL2 -DomainName contoso.com -Roles $role
 ```
 
+## SQL on Azure
+
+In case you are using SQL Server on Azure, we will automatically try to deploy the SQL SKU instead of a standard Windows server instance. In order to circumvent that and create a standard VM with your own configuration, please provide any role properties like Features or an instance name. This will trigger our cmdlets to select a normal VM image SKU instead.
+
 ## Installation Process
 The installation is done when calling 'Install-Lab' without using additional parameters. To start only the SQL Server installation, you can use 'Install-Lab -SQLServers.
 Requirements
