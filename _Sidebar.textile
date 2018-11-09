@@ -1,5 +1,6 @@
 * "1. Installation":https://github.com/AutomatedLab/AutomatedLab/wiki/1.-Installation
 * "2. Getting Started":https://github.com/AutomatedLab/AutomatedLab/wiki/2.-Getting-Started
+** "Configuration settings":https://github.com/AutomatedLab/AutomatedLab/wiki/Customizing-deployment-settings
 * 3. Defining your lab
 ** "Creating a new lab":https://github.com/AutomatedLab/AutomatedLab/wiki/Creating-a-new-lab
 *** "Using the REST API":https://github.com/AutomatedLab/AutomatedLab/wiki/Lab-building-REST-API
