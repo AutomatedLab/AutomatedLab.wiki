@@ -1,14 +1,14 @@
 # The AutomatedLab settings system
 
-Since AutomatedLab version X we are using two JSON files to control many moving parts of the lab deployments. These JSON files essentially contain all settings that were previously stored in our module manifests.
+Since AutomatedLab version X we are using two PSD1 files to control many moving parts of the lab deployments. These PSD1 files essentially contain all settings that were previously stored in our module manifests.
 
 ## Global settings
 
-AutomatedLab uses a global settings file which is valid system-wide and is located in ```$env:ProgramFiles\WindowsPowerShell\Modules\AutomatedLab\<vx.y.z>\settings.json```. Please do not remove any keys from this file, but feel free to alter them if necessary. Be aware that these settings will be overwritten when the module is updated however.
+AutomatedLab uses a global settings file which is valid system-wide and is located in ```$env:ProgramFiles\WindowsPowerShell\Modules\AutomatedLab\<vx.y.z>\settings.PSD1```. Please do not remove any keys from this file, but feel free to alter them if necessary. Be aware that these settings will be overwritten when the module is updated however.
 
 ## User settings
 
-A user settings file can be stored in ```$home\AutomatedLab\settings.json``` allowing you to override settings defined in the global configuration. To do this, simply copy the parts of the JSON document you would like to override. This file is not touched during updates.
+A user settings file can be stored in ```$home\AutomatedLab\settings.PSD1``` allowing you to override settings defined in the global configuration. To do this, simply copy the parts of the PSD1 document you would like to override. This file is not touched during updates.
 
 ## Available settings
 
