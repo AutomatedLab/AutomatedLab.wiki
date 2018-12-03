@@ -4,7 +4,7 @@ Since AutomatedLab version X we are using two JSON files to control many moving 
 
 ## Global settings
 
-AutomatedLab uses a global settings file which is valid system-wide and is located in ```$env:ProgramData\AutomatedLab\settings.json```. Please do not remove any keys from this file, but feel free to alter them if necessary. Be aware that these settings will be overwritten when the module is updated however.
+AutomatedLab uses a global settings file which is valid system-wide and is located in ```$env:ProgramFiles\WindowsPowerShell\Modules\AutomatedLab\<vx.y.z>\settings.json```. Please do not remove any keys from this file, but feel free to alter them if necessary. Be aware that these settings will be overwritten when the module is updated however.
 
 ## User settings
 
