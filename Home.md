@@ -23,13 +23,17 @@ There are two options installing AutomatedLab:
 
 ### Supported products
 This solution supports setting up virtual machines with the following products
-* Windows 7, 2008 R2, 8 / 8.1 and 2012 / 2012 R2, 10 / 2016, 2019 (Hyper-V and Azure)
-* SQL Server 2008, 2008R2, 2012, 2014, 2016, 2017
-* Visual Studio 2012, 2013, 2015
-* Exchange 2013, 2016
-* System Center Orchestrator 2012
-* Office 2013, 2016
-* DSC Pull Server
+- Windows 7, 2008 R2, 8 / 8.1 and 2012 / 2012 R2, 10 / 2016, 2019
+- SQL Server 2008, 2008R2, 2012, 2014, 2016, 2017
+- Visual Studio 2012, 2013, 2015
+- Team Foundation Services 2018, Azure DevOps
+- Exchange 2013, Exchange 2016
+- System Center Orchestrator 2012
+- System Center Configuration Manager 1809
+- MDT
+- ProGet (Private PowerShell Gallery)
+- Office 2013, 2016
+- DSC Pull Server (with SQL Reporting)
 
 ### Feature List
 * AutomatedLab (AL) makes the setup of labs extremely easy. Setting up a lab with just a single machine is [only 3 lines](https://github.com/AutomatedLab/AutomatedLab/blob/master/LabSources/SampleScripts/Introduction/01%20Single%20Win10%20Client.ps1). And even [complex labs](https://github.com/AutomatedLab/AutomatedLab/blob/master/LabSources/SampleScripts/HyperV/BigLab%202012R2%20EX%20SQL%20ORCH%20VS%20OFF.ps1) can be defined with about 100 lines (see [sample scripts](https://github.com/AutomatedLab/AutomatedLab/tree/master/LabSources/SampleScripts)).
