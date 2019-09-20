@@ -12,7 +12,7 @@ Apart from the module itself your system needs to meet the following requirement
 - A decent amount of RAM
 - An SSD for your machines is highly recommended as many issues arise from slow HDDs
 
-## Download AutomatedLab (latest version 5.10.0 released on May 15th 2019)
+## Download AutomatedLab (latest version 5.15.0 released on September 20th 2019)
 There are two options installing AutomatedLab:
 - You can use the [MSI installer](https://github.com/AutomatedLab/AutomatedLab/releases) published on GitHub.
 - Or you install from the [PowerShell Gallery](https://www.powershellgallery.com/packages/AutomatedLab/) using the cmdlet Install-Module. Please refer to the wiki for some details.
@@ -27,12 +27,12 @@ This solution supports setting up virtual machines with the following products
 - SQL Server 2008, 2008R2, 2012, 2014, 2016, 2017
 - Visual Studio 2012, 2013, 2015
 - Team Foundation Services 2018, Azure DevOps
-- Exchange 2013, Exchange 2016
+- Exchange 2013, 2016, 2019
 - System Center Orchestrator 2012
 - System Center Configuration Manager 1809
 - MDT
 - ProGet (Private PowerShell Gallery)
-- Office 2013, 2016
+- Office 2013, 2016, 2019
 - DSC Pull Server (with SQL Reporting)
 
 ### Feature List
