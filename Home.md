@@ -12,7 +12,7 @@ Apart from the module itself your system needs to meet the following requirement
 - A decent amount of RAM
 - An SSD for your machines is highly recommended as many issues arise from slow HDDs
 
-## Download AutomatedLab (latest version 5.15.0 released on September 20th 2019)
+## Download AutomatedLab (latest version 5.17.0 released on January 8th 2020)
 There are two options installing AutomatedLab:
 - You can use the [MSI installer](https://github.com/AutomatedLab/AutomatedLab/releases) published on GitHub.
 - Or you install from the [PowerShell Gallery](https://www.powershellgallery.com/packages/AutomatedLab/) using the cmdlet Install-Module. Please refer to the wiki for some details.
